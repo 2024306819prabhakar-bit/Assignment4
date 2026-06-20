@@ -1,0 +1,390 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 10% 20% 55% 15% ;
+    grid-template-columns: 20% 20% 20% 20%  20%;
+    grid-template-areas: 
+    "nav1 nav2 nav2 nav2 nav3 "
+    "subheading1 subheading2 subheading2 subheading2 subheading3"
+    "imagesection imagesection imagesection imagesection imagesection"
+    "footer1 footer1 footer2 footer3 footer3";
+}
+.nav1{
+    grid-area: nav1;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 90px;
+
+}
+.nav1 img{
+    height: 70px;
+    width: 90px;
+    margin-left: 20px;
+    
+}
+
+.nav2{
+    grid-area: nav2;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+    justify-content: center;
+    gap: 60px;
+
+}
+.nav3{
+    grid-area: nav3;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    font-size: 40px;
+}
+
+
+.subheading1{
+    grid-area: subheading1;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding-left: 80px;
+}
+.sunflower img{
+    height: 65px;
+    width: 65px;
+}
+.summer{
+    font-size: 10px;
+    gap:10px;
+}
+
+.subheading2{
+    grid-area: subheading2;
+    background-color:white;
+    overflow:hidden;
+}
+
+.subcontent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1;
+    align-items: center;
+    gap:10px;
+
+}
+
+   .subcontent img{
+    height: 40px;
+    width: 40px;
+
+    position: relative;
+    left: -180px;  /* image ko left le jayega */
+    top: -5px;
+}
+
+.subcontent p {
+    font-size: 50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: bold;
+}
+.subcontent span{
+    font-size: 50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: bold;
+}
+
+.subheading3{
+    grid-area: subheading3;
+    background-color:white;
+    overflow: hidden;
+}
+.image2  {
+
+    position: relative;
+    left:90px;
+    top: 10px;
+}
+.image2 img{
+    height: 60px;
+    width: auto;
+}
+.circleimage  {
+    position: relative;
+     left: 0px;
+    top: 0px;
+}
+.circleimage img{
+    height: 86px;
+    width: 100px;
+    filter: contrast(130%);
+}
+.imagesection{
+    grid-area: imagesection;
+    background-color: white;
+    display: grid;
+    padding: 5px;
+gap: 4px;
+    grid-template-columns:20% 20% 20% 20% 20%;
+    grid-template-rows: 18% 18% 15% 15% 24% 10%;
+    grid-template-areas: 
+    ". leftimg2 center rightimg1 ."
+    "leftimg1 leftimg2 center rightimg1 rightimg3"
+    "leftimg1 leftimg3 center rightimg1 rightimg3"
+     "leftimg1 leftimg3 center rightimg2 rightimg3 "
+     ". leftimg3 center rightimg2 year"
+     "comma . center . flowerimg3";
+}
+.leftimg1{
+    grid-area: leftimg1;
+    background-color: #feb14c;
+       overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.leftimg1 img{
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+.leftimg2{
+    grid-area: leftimg2;
+    background-color: #dfd9c0;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.leftimg2 img{
+    height: 120%;
+    width: 100%;
+    object-fit: contain;
+    object-fit: cover;
+    object-position: top; 
+    position: relative;
+bottom: 20px;
+}
+.leftimg3{
+    grid-area: leftimg3;
+    background-color: #52c5c4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.leftimg3 img{
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+.rightimg1{
+    grid-area: rightimg1;
+    background-color:#e89b64;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.rightimg1 img{
+    height:250px;
+    width: auto;
+   object-fit: contain;
+}
+.rightimg2{
+    grid-area: rightimg2;
+    background-color: #38b3ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.rightimg2 img {
+    height: 150px;
+    width: 200px;
+    object-fit: cover;
+}
+.rightimg3{
+    grid-area: rightimg3;
+    background-color:#76b68e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.rightimg3 img{
+    height: 300px;
+    width: 180px;
+    object-fit: contain;
+}
+.center{
+    grid-area: center;
+    background-color: #e9de8b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.center img{
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+.comma{
+    grid-area: comma;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.comma img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+.flowerimg3{
+    grid-area: flowerimg3;
+    background-color: white;
+    direction: flex;
+    align-items: center;
+    justify-content: center;
+}
+.flowerimg3 img {
+    height: 100%;
+    width: auto;
+    object-fit: cover;
+    position: relative;
+    left: 80px;
+}
+.year{
+    grid-area: year;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}  
+.year p {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.imagesection > div{
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+
+
+.footer1{
+    grid-area: footer1;
+    background-color: white;
+    overflow: hidden;
+}
+.footercontent1{
+position: relative;
+left: 20px;
+    font-weight: 400;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+.footercontent11{
+    font-size:25px;
+    font-weight: bold;
+  font-style: italic;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+line-height: 1;
+position: relative;
+left: 50px;
+
+}
+.footer2{
+    grid-area:footer2 ;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap:20px;
+}
+.footercontent2 img{
+    height: 65px;
+    width: auto;
+    margin-left: 90px;
+    position: relative;
+    right: 350px;
+    top:15px;
+}
+
+.footercontent22{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    position: relative;
+    top: 10px;
+    right: 250px;
+}
+.footer3{
+    grid-area: footer3;
+    background-color:white;
+    position: relative;
+    top: 20px;
+    left:60px;
+
+}
+.footercontent3{
+    font-size: 25px;
+    font-weight:300 ;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.content{
+    display: flex;
+    gap:10px;
+    align-items: flex-start;
+}
+.footercontent33{
+    font-size: 30px;
+    font-weight: 100;
+    line-height: 1;
+
+}
+.footercontent333{
+    font-size: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 100;
+}
+.icon{
+    position: relative;
+    left: 150px;
+    bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+     width: 30px;
+    height: 30px;
+
+    background-color: black;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white; /* icon color */
+    font-size: 20px
+}
